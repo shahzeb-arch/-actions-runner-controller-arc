@@ -321,6 +321,19 @@ Expected:
 
   ```yaml
   githubConfigSecret: <secret-name>
+  actions-runner-controller-arc % git remote set-url origin git@github.com:shahzeb-arch/-actions-runner-controller-arc.git
+git push origin main
+
+Enumerating objects: 132, done.
+Counting objects: 100% (132/132), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (124/124), done.
+Writing objects: 100% (132/132), 264.66 KiB | 1.08 MiB/s, done.
+Total 132 (delta 50), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (50/50), done.
+To github.com:shahzeb-arch/-actions-runner-controller-arc.git
+ * [new branch]      main -> main
+pro@MacBookPro -actions-runner-controller-arc % 
   ```
 * Cross-namespace setup needs explicit controller ServiceAccount
 YouTubeLink:https://www.youtube.com/watch?v=_F5ocPrv6io
